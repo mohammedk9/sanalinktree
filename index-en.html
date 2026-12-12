@@ -93,7 +93,7 @@ body:not(.go) main *{animation-play-state:paused!important}
 .skip:hover{background:#301b14;color:#fffcf7}
 
 /* ---- page ---- */
-.theme{position:absolute;top:14px;inset-inline-end:16px;width:40px;height:40px;border-radius:14px;border:0;background:transparent;color:var(--muted);cursor:pointer;display:grid;place-items:center}
+.theme{position:absolute;top:14px;left:16px;width:40px;height:40px;border-radius:14px;border:0;background:transparent;color:var(--muted);cursor:pointer;display:grid;place-items:center}
 .theme:hover{color:var(--ink)}
 .theme svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .avatar{width:104px;height:104px;border-radius:18px;background:var(--card);display:grid;place-items:center;box-shadow:0 7px 0 var(--shadow);animation:drop .7s cubic-bezier(.3,1.5,.5,1) both}
@@ -134,6 +134,8 @@ body:not(.go) main *{animation-play-state:paused!important}
 .about .body{padding:14px 6px 0;color:var(--muted);line-height:1.9;font-size:.95rem}
 .about .body p{margin:0 0 10px}
 .lang{color:var(--muted);font-size:.85rem;text-decoration:underline;text-underline-offset:3px}
+.langbtn{position:absolute;top:14px;left:62px;height:40px;min-width:40px;padding:0 10px;display:grid;place-items:center;border:1.5px solid var(--muted);border-radius:14px;color:var(--muted);font-weight:600;font-size:.85rem;text-decoration:none;letter-spacing:.03em}
+.langbtn:hover{color:var(--ink);border-color:var(--ink)}
 a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 
 @keyframes drop{from{opacity:0;transform:translateY(-14px)}to{opacity:1;transform:none}}
@@ -161,6 +163,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-off
 <main>
   <h1 class="sr">Sana Cafe – specialty coffee cafe in Buraydah, Qurtubah district, Al Qassim, Saudi Arabia</h1>
   <button class="theme" id="theme" aria-label="Toggle theme"><svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
+  <a class="langbtn" href="/" lang="ar" hreflang="ar" aria-label="العربية">ع</a>
   <div class="avatar" role="img" aria-label="Sana logo"><i></i></div>
   <div class="word" role="img" aria-label="SANA"></div>
   <p class="tag">Everything Sana, in one place</p>
